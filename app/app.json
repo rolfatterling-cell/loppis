@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "InstantView Shop",
+    "slug": "instantview-shop",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "se.instantview.shop",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Kameran anv\u00e4nds f\u00f6r att s\u00e4nda ditt loppisbord live.",
+        "NSPhotoLibraryUsageDescription": "Bilder anv\u00e4nds f\u00f6r ditt digitala skyltf\u00f6nster."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "se.instantview.shop"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "instantview",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
